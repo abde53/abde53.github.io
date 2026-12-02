@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Burgundy",
+    "url": "https://abde53.github.io/launcher/assets/ios26-wallpapers/burgundy.jpg",
+    "thumbnail": "https://abde53.github.io/launcher/assets/ios26-wallpapers/burgundy.jpg",
+    "author": "iDownloadBlog",
+    "collections": "iOS 26",
+    "downloadable": true,
+    "sourceUrl": "https://media.idownloadblog.com/wp-content/uploads/2026/09/iPhone-18-Pro-iOS27RC-burgundy.webp",
+    "dimensions": "942 x 2048"
+  },
+  {
+    "name": "Black",
+    "url": "https://abde53.github.io/launcher/assets/ios26-wallpapers/black.jpg",
+    "thumbnail": "https://abde53.github.io/launcher/assets/ios26-wallpapers/black.jpg",
+    "author": "iDownloadBlog",
+    "collections": "iOS 26",
+    "downloadable": true,
+    "sourceUrl": "https://media.idownloadblog.com/wp-content/uploads/2026/09/iPhone-18-Pro-iOS27RC-black.webp",
+    "dimensions": "942 x 2048"
+  },
+  {
+    "name": "Glacier",
+    "url": "https://abde53.github.io/launcher/assets/ios26-wallpapers/glacier.jpg",
+    "thumbnail": "https://abde53.github.io/launcher/assets/ios26-wallpapers/glacier.jpg",
+    "author": "iDownloadBlog",
+    "collections": "iOS 26",
+    "downloadable": true,
+    "sourceUrl": "https://media.idownloadblog.com/wp-content/uploads/2026/09/iPhone-18-Pro-iOS27RC-glacier.webp",
+    "dimensions": "942 x 2048"
+  },
+  {
+    "name": "Silver",
+    "url": "https://abde53.github.io/launcher/assets/ios26-wallpapers/silver.jpg",
+    "thumbnail": "https://abde53.github.io/launcher/assets/ios26-wallpapers/silver.jpg",
+    "author": "iDownloadBlog",
+    "collections": "iOS 26",
+    "downloadable": true,
+    "sourceUrl": "https://media.idownloadblog.com/wp-content/uploads/2026/09/iPhone-18-Pro-iOS27RC-silver.webp",
+    "dimensions": "942 x 2048"
+  }
+]
