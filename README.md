@@ -6,6 +6,7 @@ Static sites for the Android apps, served by GitHub Pages at https://abde53.gith
 | --- | --- |
 | `launcher/` | `launcher/ios 17/website`: `npm run deploy` |
 | `ff-bundles/` | `FF bundles/website`: `node build.mjs`, deploy `public` |
+| `ff-headshot-booster/` | `FF Headshot Game Booster/website`: `node build.mjs`, deploy `public` |
 | `cute-sticker-anime/` | `Cute Sticker Anime gif/website`: `python generate.py`, copy pages to `dist`, deploy `dist` |
 | `pikascanner/` | `tcg card scanner/code source/website`: `npm run build`, deploy `dist` |
 | `keyboard-theme/` | `keyboard theme/vibe cute keyboard theme/website`: `npm run build`, deploy `dist` |
