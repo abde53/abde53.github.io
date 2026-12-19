@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Midnight Aurora",
+    "url": "https://abde53.github.io/launcher/assets/auroraglass-wallpapers/midnight-aurora.png",
+    "thumbnail": "https://abde53.github.io/launcher/assets/auroraglass-wallpapers/midnight-aurora.png",
+    "author": "Cutomo",
+    "collections": "Aurora Glass",
+    "downloadable": true,
+    "dimensions": "1080 x 2340"
+  },
+  {
+    "name": "Polar Glow",
+    "url": "https://abde53.github.io/launcher/assets/auroraglass-wallpapers/polar-glow.png",
+    "thumbnail": "https://abde53.github.io/launcher/assets/auroraglass-wallpapers/polar-glow.png",
+    "author": "Cutomo",
+    "collections": "Aurora Glass",
+    "downloadable": true,
+    "dimensions": "1080 x 2340"
+  },
+  {
+    "name": "Violet Tide",
+    "url": "https://abde53.github.io/launcher/assets/auroraglass-wallpapers/violet-tide.png",
+    "thumbnail": "https://abde53.github.io/launcher/assets/auroraglass-wallpapers/violet-tide.png",
+    "author": "Cutomo",
+    "collections": "Aurora Glass",
+    "downloadable": true,
+    "dimensions": "1080 x 2340"
+  },
+  {
+    "name": "Neon Dawn",
+    "url": "https://abde53.github.io/launcher/assets/auroraglass-wallpapers/neon-dawn.png",
+    "thumbnail": "https://abde53.github.io/launcher/assets/auroraglass-wallpapers/neon-dawn.png",
+    "author": "Cutomo",
+    "collections": "Aurora Glass",
+    "downloadable": true,
+    "dimensions": "1080 x 2340"
+  }
+]

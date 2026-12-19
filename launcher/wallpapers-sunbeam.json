@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Morning Sun",
+    "url": "https://abde53.github.io/launcher/assets/sunbeam-wallpapers/morning-sun.png",
+    "thumbnail": "https://abde53.github.io/launcher/assets/sunbeam-wallpapers/morning-sun.png",
+    "author": "Cutomo",
+    "collections": "Sunbeam",
+    "downloadable": true,
+    "dimensions": "1080 x 2340"
+  },
+  {
+    "name": "Citrus Wave",
+    "url": "https://abde53.github.io/launcher/assets/sunbeam-wallpapers/citrus-wave.png",
+    "thumbnail": "https://abde53.github.io/launcher/assets/sunbeam-wallpapers/citrus-wave.png",
+    "author": "Cutomo",
+    "collections": "Sunbeam",
+    "downloadable": true,
+    "dimensions": "1080 x 2340"
+  },
+  {
+    "name": "Golden Hour",
+    "url": "https://abde53.github.io/launcher/assets/sunbeam-wallpapers/golden-hour.png",
+    "thumbnail": "https://abde53.github.io/launcher/assets/sunbeam-wallpapers/golden-hour.png",
+    "author": "Cutomo",
+    "collections": "Sunbeam",
+    "downloadable": true,
+    "dimensions": "1080 x 2340"
+  },
+  {
+    "name": "Honey Dusk",
+    "url": "https://abde53.github.io/launcher/assets/sunbeam-wallpapers/honey-dusk.png",
+    "thumbnail": "https://abde53.github.io/launcher/assets/sunbeam-wallpapers/honey-dusk.png",
+    "author": "Cutomo",
+    "collections": "Sunbeam",
+    "downloadable": true,
+    "dimensions": "1080 x 2340"
+  }
+]

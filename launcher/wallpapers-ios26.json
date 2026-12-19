@@ -1,42 +1,134 @@
 [
   {
-    "name": "Burgundy",
-    "url": "https://abde53.github.io/launcher/assets/ios26-wallpapers/burgundy.jpg",
-    "thumbnail": "https://abde53.github.io/launcher/assets/ios26-wallpapers/burgundy.jpg",
-    "author": "iDownloadBlog",
-    "collections": "iOS 26",
+    "name": "Copper Silk",
+    "url": "https://abde53.github.io/launcher/assets/copperglass-wallpapers/copper-silk.png",
+    "thumbnail": "https://abde53.github.io/launcher/assets/copperglass-wallpapers/copper-silk.png",
+    "author": "Cutomo",
+    "collections": "Cutomo",
     "downloadable": true,
-    "sourceUrl": "https://media.idownloadblog.com/wp-content/uploads/2026/09/iPhone-18-Pro-iOS27RC-burgundy.webp",
-    "dimensions": "942 x 2048"
+    "dimensions": "1080 x 2340",
+    "copyright": "Cutomo",
+    "size": "1.0 MB"
   },
   {
-    "name": "Black",
-    "url": "https://abde53.github.io/launcher/assets/ios26-wallpapers/black.jpg",
-    "thumbnail": "https://abde53.github.io/launcher/assets/ios26-wallpapers/black.jpg",
-    "author": "iDownloadBlog",
-    "collections": "iOS 26",
+    "name": "Amber Dune",
+    "url": "https://abde53.github.io/launcher/assets/copperglass-wallpapers/amber-dune.png",
+    "thumbnail": "https://abde53.github.io/launcher/assets/copperglass-wallpapers/amber-dune.png",
+    "author": "Cutomo",
+    "collections": "Cutomo",
     "downloadable": true,
-    "sourceUrl": "https://media.idownloadblog.com/wp-content/uploads/2026/09/iPhone-18-Pro-iOS27RC-black.webp",
-    "dimensions": "942 x 2048"
+    "dimensions": "1080 x 2340",
+    "copyright": "Cutomo",
+    "size": "1.0 MB"
   },
   {
-    "name": "Glacier",
-    "url": "https://abde53.github.io/launcher/assets/ios26-wallpapers/glacier.jpg",
-    "thumbnail": "https://abde53.github.io/launcher/assets/ios26-wallpapers/glacier.jpg",
-    "author": "iDownloadBlog",
-    "collections": "iOS 26",
+    "name": "Rose Bronze",
+    "url": "https://abde53.github.io/launcher/assets/copperglass-wallpapers/rose-bronze.png",
+    "thumbnail": "https://abde53.github.io/launcher/assets/copperglass-wallpapers/rose-bronze.png",
+    "author": "Cutomo",
+    "collections": "Cutomo",
     "downloadable": true,
-    "sourceUrl": "https://media.idownloadblog.com/wp-content/uploads/2026/09/iPhone-18-Pro-iOS27RC-glacier.webp",
-    "dimensions": "942 x 2048"
+    "dimensions": "1080 x 2340",
+    "copyright": "Cutomo",
+    "size": "1.1 MB"
   },
   {
-    "name": "Silver",
-    "url": "https://abde53.github.io/launcher/assets/ios26-wallpapers/silver.jpg",
-    "thumbnail": "https://abde53.github.io/launcher/assets/ios26-wallpapers/silver.jpg",
-    "author": "iDownloadBlog",
-    "collections": "iOS 26",
+    "name": "Ember Night",
+    "url": "https://abde53.github.io/launcher/assets/copperglass-wallpapers/ember-night.png",
+    "thumbnail": "https://abde53.github.io/launcher/assets/copperglass-wallpapers/ember-night.png",
+    "author": "Cutomo",
+    "collections": "Cutomo",
     "downloadable": true,
-    "sourceUrl": "https://media.idownloadblog.com/wp-content/uploads/2026/09/iPhone-18-Pro-iOS27RC-silver.webp",
-    "dimensions": "942 x 2048"
+    "dimensions": "1080 x 2340",
+    "copyright": "Cutomo",
+    "size": "0.8 MB"
+  },
+  {
+    "name": "Morning Sun",
+    "url": "https://abde53.github.io/launcher/assets/sunbeam-wallpapers/morning-sun.png",
+    "thumbnail": "https://abde53.github.io/launcher/assets/sunbeam-wallpapers/morning-sun.png",
+    "author": "Cutomo",
+    "collections": "Cutomo",
+    "downloadable": true,
+    "dimensions": "1080 x 2340",
+    "copyright": "Cutomo",
+    "size": "0.9 MB"
+  },
+  {
+    "name": "Citrus Wave",
+    "url": "https://abde53.github.io/launcher/assets/sunbeam-wallpapers/citrus-wave.png",
+    "thumbnail": "https://abde53.github.io/launcher/assets/sunbeam-wallpapers/citrus-wave.png",
+    "author": "Cutomo",
+    "collections": "Cutomo",
+    "downloadable": true,
+    "dimensions": "1080 x 2340",
+    "copyright": "Cutomo",
+    "size": "1.0 MB"
+  },
+  {
+    "name": "Golden Hour",
+    "url": "https://abde53.github.io/launcher/assets/sunbeam-wallpapers/golden-hour.png",
+    "thumbnail": "https://abde53.github.io/launcher/assets/sunbeam-wallpapers/golden-hour.png",
+    "author": "Cutomo",
+    "collections": "Cutomo",
+    "downloadable": true,
+    "dimensions": "1080 x 2340",
+    "copyright": "Cutomo",
+    "size": "0.9 MB"
+  },
+  {
+    "name": "Honey Dusk",
+    "url": "https://abde53.github.io/launcher/assets/sunbeam-wallpapers/honey-dusk.png",
+    "thumbnail": "https://abde53.github.io/launcher/assets/sunbeam-wallpapers/honey-dusk.png",
+    "author": "Cutomo",
+    "collections": "Cutomo",
+    "downloadable": true,
+    "dimensions": "1080 x 2340",
+    "copyright": "Cutomo",
+    "size": "1.0 MB"
+  },
+  {
+    "name": "Midnight Aurora",
+    "url": "https://abde53.github.io/launcher/assets/auroraglass-wallpapers/midnight-aurora.png",
+    "thumbnail": "https://abde53.github.io/launcher/assets/auroraglass-wallpapers/midnight-aurora.png",
+    "author": "Cutomo",
+    "collections": "Cutomo",
+    "downloadable": true,
+    "dimensions": "1080 x 2340",
+    "copyright": "Cutomo",
+    "size": "1.1 MB"
+  },
+  {
+    "name": "Polar Glow",
+    "url": "https://abde53.github.io/launcher/assets/auroraglass-wallpapers/polar-glow.png",
+    "thumbnail": "https://abde53.github.io/launcher/assets/auroraglass-wallpapers/polar-glow.png",
+    "author": "Cutomo",
+    "collections": "Cutomo",
+    "downloadable": true,
+    "dimensions": "1080 x 2340",
+    "copyright": "Cutomo",
+    "size": "1.0 MB"
+  },
+  {
+    "name": "Violet Tide",
+    "url": "https://abde53.github.io/launcher/assets/auroraglass-wallpapers/violet-tide.png",
+    "thumbnail": "https://abde53.github.io/launcher/assets/auroraglass-wallpapers/violet-tide.png",
+    "author": "Cutomo",
+    "collections": "Cutomo",
+    "downloadable": true,
+    "dimensions": "1080 x 2340",
+    "copyright": "Cutomo",
+    "size": "1.0 MB"
+  },
+  {
+    "name": "Neon Dawn",
+    "url": "https://abde53.github.io/launcher/assets/auroraglass-wallpapers/neon-dawn.png",
+    "thumbnail": "https://abde53.github.io/launcher/assets/auroraglass-wallpapers/neon-dawn.png",
+    "author": "Cutomo",
+    "collections": "Cutomo",
+    "downloadable": true,
+    "dimensions": "1080 x 2340",
+    "copyright": "Cutomo",
+    "size": "1.0 MB"
   }
 ]

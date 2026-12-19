@@ -27,7 +27,7 @@ nav a:hover,.footer-links a:hover{color:var(--blue)}
 .hero-note{font-size:12px!important;color:#bfc0de!important;margin-top:22px}
 .device-area{display:flex;justify-content:center;align-self:stretch;align-items:center;position:relative}
 .device-area:before{content:"";position:absolute;width:370px;height:370px;background:#a3a0ff52;filter:blur(50px);border-radius:50%}
-.phone{position:relative;border:6px solid #272842;border-radius:40px;width:244px;height:465px;background:linear-gradient(180deg,#0d122455,#090b3855),url('assets/wallpaper.jpg') center/cover;box-shadow:0 35px 90px #0a0a2f88;transform:rotate(7deg);padding:34px 17px}
+.phone{position:relative;border:6px solid #272842;border-radius:40px;width:244px;height:465px;background:linear-gradient(180deg,#0d122455,#090b3855),url('assets/auroraglass-wallpapers/midnight-aurora.png') center/cover;box-shadow:0 35px 90px #0a0a2f88;transform:rotate(7deg);padding:34px 17px}
 .phone:before{content:"";position:absolute;top:9px;left:50%;transform:translateX(-50%);height:20px;width:78px;border-radius:20px;background:#191a30}
 .phone-time{text-align:center;margin:24px 0 58px;font:700 35px/1 Manrope,sans-serif;letter-spacing:-.05em;text-shadow:0 2px 12px #181538}
 .phone-time span{display:block;font:600 11px/1.5 "DM Sans",sans-serif;letter-spacing:.02em;margin-top:6px}
